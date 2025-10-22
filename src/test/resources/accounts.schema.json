@@ -30,7 +30,8 @@
       },
       "currency": {
         "type": "string",
-        "enum": ["RUB", "USD"]
+        "key": "RUB",
+        "another_key": "USD"
       }
     }
   }
